@@ -1,0 +1,146 @@
+{
+  "game_files": 17,
+  "game_entries": 19,
+  "game_bytes": 116407,
+  "screenshots": [
+    "01-day-gather.jpg",
+    "02-night-wolves.jpg",
+    "03-crafting.jpg",
+    "04-threat.jpg"
+  ],
+  "dossier_bytes": 982259,
+  "dossier_sha256": "74df42be10c39ff27962a35a0848698cf16d7da851b12d30a8ea326246793708",
+  "output_entries": 26,
+  "output_byte_identical": true,
+  "dossier_matches_library": true,
+  "references_local": true,
+  "kit_vendor_unchanged": true,
+  "files": [
+    {
+      "path": "dossier.json",
+      "bytes": 982259,
+      "sha256": "74df42be10c39ff27962a35a0848698cf16d7da851b12d30a8ea326246793708"
+    },
+    {
+      "path": "game/",
+      "directory": true
+    },
+    {
+      "path": "game/css/",
+      "directory": true
+    },
+    {
+      "path": "game/css/style.css",
+      "bytes": 15800,
+      "sha256": "ec3890445c04ffd538815cc8e870ec9b0fada0034e3c562b50fdfe77277e04d5"
+    },
+    {
+      "path": "game/index.html",
+      "bytes": 7698,
+      "sha256": "f55387930fdb882e6db374eba3ab1c1eee59e70570f8c67388a11353c996160e"
+    },
+    {
+      "path": "game/js/",
+      "directory": true
+    },
+    {
+      "path": "game/js/audio.js",
+      "bytes": 1214,
+      "sha256": "200554ce39c79c85fca49b846d596176ffe211ead4e1056f6c0d0421d9199f5a"
+    },
+    {
+      "path": "game/js/crafting.js",
+      "bytes": 5194,
+      "sha256": "4ab27244096e8c74eed96be153efa3272c7fd74cb53f333aeb383b88dd0bfdb2"
+    },
+    {
+      "path": "game/js/day-night.js",
+      "bytes": 1866,
+      "sha256": "7ff8db8a25809bb39d3bc5e7a0733327dcc9ec47c67eb7088998c6661da02704"
+    },
+    {
+      "path": "game/js/hud.js",
+      "bytes": 8975,
+      "sha256": "3ef3de758211d96cec342dadbd3cb88450626988a7aaec29823af030db3a1ded"
+    },
+    {
+      "path": "game/js/icons.js",
+      "bytes": 3160,
+      "sha256": "155685745541dfb92ba702c85f479901bef6b82ff1efb15df081bf82ac41efab"
+    },
+    {
+      "path": "game/js/input.js",
+      "bytes": 1613,
+      "sha256": "35080e2c40c85f2ffa1f4f72bbbb004ab85c86d0ca0eec59d7a1583480830ce1"
+    },
+    {
+      "path": "game/js/main.js",
+      "bytes": 10641,
+      "sha256": "f70a8f8dc4deddf859fb4896443e8833a5e1efe256bbea205e2d5392c9a12a58"
+    },
+    {
+      "path": "game/js/math.js",
+      "bytes": 968,
+      "sha256": "0161414b7c0f4cc2ad93e0e831fd67c219f8e0307233a8098f9168dd6b6ca2bf"
+    },
+    {
+      "path": "game/js/player.js",
+      "bytes": 7380,
+      "sha256": "ef4ec1681e991c0cdc5c7b8783d6ea3955ee45f116c86c749b4c5cc11d334961"
+    },
+    {
+      "path": "game/js/render.js",
+      "bytes": 17032,
+      "sha256": "29f0e0a7e2fcb00b9b2bc185ee8bafddcd388a589a7380f23aff6cf65c1d998c"
+    },
+    {
+      "path": "game/js/sprite-art.js",
+      "bytes": 15070,
+      "sha256": "0047916c5af8c7df1bd5a812a37492a7be80b722c24152afe12deae1f1e56d87"
+    },
+    {
+      "path": "game/js/staging.js",
+      "bytes": 4690,
+      "sha256": "73b7645505a913718d41d9e8cde829b07dd2844053394b6226bf8874d912705d"
+    },
+    {
+      "path": "game/js/terrain-art.js",
+      "bytes": 4227,
+      "sha256": "b89132451f9c26046cfbc31bac4e80503a128b1293f019e440099484b38537d5"
+    },
+    {
+      "path": "game/js/wolves.js",
+      "bytes": 5559,
+      "sha256": "052709af9b745f3fae27c0a6dc214710c9dc41557b5a7f38460b9fda55f1f240"
+    },
+    {
+      "path": "game/js/world.js",
+      "bytes": 5320,
+      "sha256": "7b8cf2cc8ccb5113ea9d5871066c52dd3d64e234d7afbb8987ba12d3b6504800"
+    },
+    {
+      "path": "screenshots/",
+      "directory": true
+    },
+    {
+      "path": "screenshots/01-day-gather.jpg",
+      "bytes": 175000,
+      "sha256": "c94008baebf614ba98b821a287be88161e8f736ae81760d06ccde32d97427bc1"
+    },
+    {
+      "path": "screenshots/02-night-wolves.jpg",
+      "bytes": 140861,
+      "sha256": "1591f672e9e4306a887235114ec109b90db14ad74d3ac78a7b9638e5db2752e8"
+    },
+    {
+      "path": "screenshots/03-crafting.jpg",
+      "bytes": 176295,
+      "sha256": "e3178aa0c086827ceaa344c58730d1d2b93744e9f9b5164fbbefec31fa60ef6d"
+    },
+    {
+      "path": "screenshots/04-threat.jpg",
+      "bytes": 153829,
+      "sha256": "2266b58405b01fc0c8be1cc0984bdaedb06187c30da418acd3b89a9be3cdc75b"
+    }
+  ]
+}

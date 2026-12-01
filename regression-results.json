@@ -1,0 +1,126 @@
+{
+  "checks_passed": 21,
+  "checks": [
+    {
+      "name": "Stationary cursor aim stays right while the camera follows south",
+      "ok": true
+    },
+    {
+      "name": "Aim reprojection uses the current camera every tick",
+      "ok": true,
+      "angle": 3.183231456205249e-14
+    },
+    {
+      "name": "Spear sprite rotates to the actual attack vector in every direction",
+      "ok": true,
+      "directions": 6
+    },
+    {
+      "name": "North shoreline keeps the entire character below the HUD",
+      "ok": true
+    },
+    {
+      "name": "Walking north cannot enter the clipped strip",
+      "ok": true,
+      "screenHead": 95.5333333333333
+    },
+    {
+      "name": "All coastal pack spawns and later positions remain on land",
+      "ok": true,
+      "spawned": 20
+    },
+    {
+      "name": "One wall footprint drives placement and padded collision",
+      "ok": true
+    },
+    {
+      "name": "Overlapping wall placement is rejected while a separate wall still succeeds",
+      "ok": true,
+      "first": true,
+      "overlap": false,
+      "separate": true,
+      "structures": 2
+    },
+    {
+      "name": "Wolves do not bite a nearby wall outside their route",
+      "ok": true,
+      "health": 140
+    },
+    {
+      "name": "A route intersecting the visible wall stops and takes spike damage",
+      "ok": true
+    },
+    {
+      "name": "Journal does not credit inventory, a bare fire, or an unlit torch",
+      "ok": true
+    },
+    {
+      "name": "Gathering all materials, fueling, and a lit-torch night earn credit",
+      "ok": true,
+      "progress": {
+        "wood": true,
+        "stone": true,
+        "fiber": true,
+        "fireBuilt": true,
+        "fireFueled": true,
+        "torchCrafted": true,
+        "torchUsedThisNight": false,
+        "torchNight": true
+      }
+    },
+    {
+      "name": "Night countdown reaches dawn at second 92, not 96",
+      "ok": true,
+      "nightSeconds": 0.5
+    },
+    {
+      "name": "Final-tick starvation wins over rescue",
+      "ok": true,
+      "status": "dead"
+    },
+    {
+      "name": "Final dawn cold kills before rescue at elapsed 287.99",
+      "ok": true,
+      "status": "dead",
+      "health": 0,
+      "cold": true
+    },
+    {
+      "name": "Later packs press through a torch but respect a fueled campfire",
+      "ok": true,
+      "torch": 0.07862068965517241,
+      "fire": 0.7435897435897436
+    },
+    {
+      "name": "Two starting berries cannot cover three nights of hunger",
+      "ok": true,
+      "budget": 126,
+      "threeNightNeeds": 201.6
+    },
+    {
+      "name": "Vent rim gives real warmth without fuel or enemy deterrence",
+      "ok": true
+    },
+    {
+      "name": "Vent core burns nine health per second, including through a cloak",
+      "ok": true,
+      "health": 90.99999999999966
+    },
+    {
+      "name": "Crafting shows all six recipes without covering the playfield",
+      "ok": true,
+      "left": 932,
+      "lastRecipeBottom": 678.59375
+    },
+    {
+      "name": "Threat view contains the volcano, a vent and the second camp",
+      "ok": true,
+      "summit": {
+        "x": 517,
+        "y": 272
+      }
+    }
+  ],
+  "browser_errors": [],
+  "external_requests": []
+}

@@ -1,0 +1,43 @@
+{
+  "checks_passed": 37,
+  "browser": "HeadlessChrome/159.0.8154.6",
+  "browser_errors": [],
+  "external_requests": [],
+  "journey": {
+    "status": "won",
+    "nights": 3,
+    "health": 100,
+    "hunger": 66.53999999998967,
+    "score": 1555,
+    "gathered": 30,
+    "crafted": 9,
+    "elapsed": 288.00000000006673,
+    "inventory": {
+      "wood": 21,
+      "stone": 14,
+      "fiber": 21,
+      "berry": 12,
+      "meal": 0,
+      "hide": 0
+    },
+    "cause": ""
+  },
+  "responsive_viewport": {
+    "width": 768,
+    "height": 480
+  },
+  "method": "Real Chromium, keyboard and mouse events, and targeted state tests. The three-night controller repositions between resources but uses real gathering, crafting, cooking and fuel consumption; it does not inject resources or health.",
+  "idle_bot": {
+    "status": "dead",
+    "elapsed": 164.76940000000226,
+    "health": 0,
+    "hunger": 10.661420000007276,
+    "score": 187,
+    "gathered": 1,
+    "crafted": 1,
+    "kills": 0,
+    "structures": 0,
+    "berries_eaten": 2,
+    "cause": "The ember-wolves found a gap. A torch makes them hesitate; a spear and spike walls finish the argument."
+  }
+}
