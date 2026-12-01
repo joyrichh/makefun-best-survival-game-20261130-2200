@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#132321">
+  <meta name="description" content="A small island. Three long nights. An original wilderness survival game.">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./css/style.css">
+  <title>Emberfall Isle — 3-night survival, 6 recipes, fuel-driven light, wolf packs, cooking and destructible barricades</title>
+</head>
+<body>
+  <main id="game-shell" aria-label="Emberfall Isle — 3-night survival, 6 recipes, fuel-driven light, wolf packs, cooking and destructible barricades">
+    <canvas id="island" width="1200" height="750" aria-label="Island world. Move with WASD or arrow keys, E to gather, Space to attack, C to craft."></canvas>
+    <header id="topbar">
+      <div class="wordmark"><span class="brand-flame" aria-hidden="true">♢</span><div><h1 title="Emberfall Isle — 3-night survival, 6 recipes, fuel-driven light, wolf packs, cooking and destructible barricades">EMBERFALL <span>ISLE</span></h1><p>3 NIGHTS · 6 RECIPES · ONE FIRE</p></div></div>
+      <div id="clock" class="clock"><div><span id="phase-icon">☀</span><strong id="phase-name">DAY 01</strong><span id="phase-countdown">Dusk in 00:56</span></div><div class="cycle-track"><span id="cycle-progress"></span><i></i><i></i><i></i></div></div>
+      <div class="top-actions"><span id="weather">CLEAR SKIES <small>18°</small></span><button id="sound-button" class="icon-button" title="Toggle synthesized sound" aria-label="Toggle sound">♪</button><button id="pause-button" class="icon-button" title="Pause (P / Escape)" aria-label="Pause game">Ⅱ</button></div>
+    </header>
+    <section id="vitals" aria-label="Survival vitals">
+      <div class="vital"><span class="vital-icon health-icon">♥</span><div><div class="vital-caption"><span>HEALTH</span><b id="health-value">100 <small>/ 100</small></b></div><div class="meter"><span id="health-meter"></span></div></div></div>
+      <div class="vital"><span class="vital-icon hunger-icon">◒</span><div><div class="vital-caption"><span>HUNGER</span><b id="hunger-value">100 <small>/ 100</small></b></div><div class="meter"><span id="hunger-meter"></span></div></div></div>
+      <div class="stamina-line"><span>STAMINA</span><div class="meter"><span id="stamina-meter"></span></div><span>SHIFT</span></div>
+    </section>
+    <div id="region-label"><span class="tiny-diamond">◆</span> CINDERCOAST <span class="region-rule"></span><small>Southern shore</small></div>
+    <div id="world-caption"><span class="caption-dot"></span><span id="condition-text">The daylight is yours. Make it count.</span></div>
+    <aside id="sidebar">
+      <section class="journal panel">
+        <div class="eyebrow"><span>FIELD JOURNAL</span><span class="journal-number">01 / 03</span></div>
+        <h2>Outlast the island.</h2>
+        <p>Three nights. One chance home.<br>Be here when the rescue ship comes.</p>
+        <div class="night-progress"><span id="night-dot-0">Ⅰ</span><i></i><span id="night-dot-1">Ⅱ</span><i></i><span id="night-dot-2">Ⅲ</span></div>
+        <div class="objective" id="objective-gather"><span>◇</span><div>Gather your bearings<small>Collect wood, stone & fiber</small></div></div>
+        <div class="objective" id="objective-fire"><span>◇</span><div>A light in the dark<small>Build and fuel a campfire</small></div></div>
+        <div class="objective" id="objective-night"><span>◇</span><div>Don't become the hunted<small>Craft a torch. Survive the night.</small></div></div>
+      </section>
+      <section class="backpack panel">
+        <div class="eyebrow"><span>BACKPACK</span><span id="pack-count">8 ITEMS</span></div>
+        <div id="inventory-grid"></div>
+      </section>
+      <section class="workbench panel">
+        <div class="eyebrow"><span>MAKE SOMETHING</span><kbd>C</kbd></div>
+        <button id="open-crafting" class="craft-open"><span class="craft-hammer">⚒</span><span>Craft & build<small>Turn a little into a lifeline.</small></span><b>↗</b></button>
+        <div id="survival-tip">TIP <span>Fire keeps you warm.<br>Light keeps them away.</span></div>
+      </section>
+    </aside>
+    <div id="toast-stack" aria-live="polite"></div>
+    <div id="interaction-prompt"></div>
+    <div id="build-hint" hidden><kbd>CLICK</kbd> PLACE BLUEPRINT <span>·</span> <kbd>ESC</kbd> CANCEL</div>
+    <footer id="toolbar">
+      <div class="tool-row">
+        <button id="tool-gather" class="tool selected"><kbd>E</kbd><span class="tool-icon" data-icon="hand"></span><span>GATHER</span></button>
+        <button id="tool-attack" class="tool"><kbd>SPACE</kbd><span class="tool-icon" data-icon="spear"></span><span id="weapon-name">STRIKE</span></button>
+        <button id="tool-torch" class="tool"><kbd>Q</kbd><span class="tool-icon" data-icon="torch"></span><span id="torch-label">NO TORCH</span></button>
+        <button id="tool-eat" class="tool"><kbd>R</kbd><span class="tool-icon" data-icon="berry"></span><span>EAT</span></button>
+        <button id="tool-build" class="tool"><kbd>C</kbd><span class="tool-icon" data-icon="wall"></span><span>BUILD</span></button>
+        <button id="tool-fuel" class="tool"><kbd>F</kbd><span class="tool-icon" data-icon="fire"></span><span>ADD FUEL</span></button>
+      </div>
+      <div class="control-guide"><span><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> MOVE</span><span><kbd>SHIFT</kbd> SPRINT</span><span><span class="mouse-symbol">↖</span> AIM / INTERACT</span><span id="torch-fuel">NO LIGHT EQUIPPED</span></div>
+    </footer>
+    <section id="crafting-modal" class="modal workbench-dock" aria-label="Crafting workbench" hidden>
+      <div class="modal-heading"><div><div class="eyebrow">SIX SURVIVAL RECIPES</div><h2>Workbench</h2></div><button id="close-crafting" class="close-button" aria-label="Close crafting">×</button></div>
+      <p class="modal-intro">Craft supplies; keep your camp in view. <span>Planning pauses time.</span></p>
+      <div id="recipe-grid"></div>
+      <div class="modal-footer"><span>Build on clear ground.</span><span><kbd>ESC</kbd> BACK</span></div>
+    </section>
+    <section id="intro" class="screen-overlay">
+      <div class="intro-card"><div class="eyebrow">A WILDERNESS SURVIVAL STORY</div><div class="intro-emblem">♢</div><h2>Every dusk<br>has teeth.</h2><p>You washed ashore with next to nothing.<br>Gather. Build a fire. Keep the wolves at bay.<br><strong>Survive three nights to see home again.</strong></p><button id="start-button" class="primary-button">WASH ASHORE <span>↗</span></button><div class="intro-keys">WASD to move <span>·</span> E to gather <span>·</span> C to craft</div></div>
+      <div class="intro-note">EMBERFALL ISLE <span>AN ORIGINAL, CODE-DRAWN WORLD</span></div>
+    </section>
+    <section id="pause-screen" class="screen-overlay" hidden><div class="end-card"><div class="eyebrow">TAKE A BREATH</div><h2>The island can wait.</h2><p>The fire, the hunger, and the wolves are paused.</p><button id="resume-button" class="primary-button">BACK TO THE WILDS <span>↗</span></button><button id="restart-paused" class="text-button">Start a new journey</button></div></section>
+    <section id="end-screen" class="screen-overlay" hidden><div class="end-card"><div id="end-eyebrow" class="eyebrow">THE ISLAND REMEMBERS</div><h2 id="end-title">The embers went out.</h2><p id="end-description"></p><div id="end-stats"></div><button id="restart-button" class="primary-button">ANOTHER DAWN <span>↗</span></button></div></section>
+  </main>
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>
